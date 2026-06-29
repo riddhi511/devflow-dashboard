@@ -1,4 +1,4 @@
-# ⚡ DevFlow – AI-Powered Developer Productivity Dashboard
+# ⚡ PipelineIQ – AI-Powered Developer Productivity Dashboard
 
 A full-stack developer productivity dashboard that monitors CI/CD pipelines, detects dependency drift, tracks flaky tests, reviews pull requests, and provides an AI-powered assistant — all in one place.
 
